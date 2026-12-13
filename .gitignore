@@ -1,0 +1,16 @@
+node_modules/
+dist/
+dist-ssr/
+*.log
+npm-debug.log*
+.DS_Store
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+server/.env
+client/.env
+
+# User uploaded media
+server/uploads/
