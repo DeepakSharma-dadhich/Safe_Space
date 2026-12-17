@@ -24,10 +24,6 @@ An anonymous mental-health & well-being community platform featuring peer expres
    npm --prefix client run dev
    ```
 
-## Demo & Admin Access
-- Any `@gmail.com` address can log in directly on `/login` for local demo testing.
-- `admin@gmail.com` (or `ADMIN_EMAIL` in `server/.env`) unlocks the `/admin` moderation queue without exposing private user emails.
-
 ## Checks
 ```bash
 npm --prefix client run lint
